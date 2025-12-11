@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background-image: url("../static/image/background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.container {
+    width: 350px;
+    margin: 70px auto;
+    background: white;
+    padding: 25px;
+    box-shadow: 0px 0px 10px gray;
+    border-radius: 8px;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+}
+
+li button {
+    margin-left: 5px;
+    padding: 5px 10px;
+}
+
+li button:first-child {
+    background: #ffaa00;
+}
+
+li button:first-child:hover {
+    background: #e69900;
+}
+
+button {
+    width: 95%;
+    padding: 10px;
+    background: #008;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #006bd1;
+}
+
+.task-box {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+ul {
+    text-align: left;
+    padding-left: 0;
+}
+
+li {
+    background: #ecec;
+    padding: 10px;
+    margin: 6px 0;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 6px;
+}
+
+.logout {
+    background: rebeccapurple;
+}
+
+a {
+    color: #006ad3;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+#msg {
+    color: red;
+    margin-top: 10px;
+}
